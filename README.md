@@ -3,7 +3,7 @@
 This image contains the following development tools:
 - Go
 - Rust
-- CMake (the new version of `cmake` is installed under `/usr/local/bin`.)
+- CMake (the new version of `cmake` is installed under `/usr/local/bin`)
 - Valgrind
 - gdbgui
 
@@ -41,6 +41,10 @@ The OS is configured with 2 UNIX users:
 |----------|--------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------|
 | `root`   | `root`       | `ssh -o StrictHostKeychecking=no -o UserKnownHostsFile=NUL -o PreferredAuthentications=publickey -o IdentitiesOnly=yes -o IdentityFile=private.key -p 2222 root@localhost` | `ssh -o UserKnownHostsFile=NUL -o StrictHostKeychecking=no -o IdentitiesOnly=yes -p 2222 root@localhost` |
 | `dev`    | `dev`        | `ssh -o StrictHostKeychecking=no -o UserKnownHostsFile=NUL -o PreferredAuthentications=publickey -o IdentitiesOnly=yes -o IdentityFile=private.key -p 2222 dev@localhost`  | `ssh -o UserKnownHostsFile=NUL -o StrictHostKeychecking=no -o IdentitiesOnly=yes -p 2222 dev@localhost`  |
+
+You can use the following scripts:
+- [ssh-as-dev.bat](ssh-as-dev.bat)
+- [ssh-as-root.bat](ssh-as-root.bat)
 
 > `dev` is "_sudoer_".
 

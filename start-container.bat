@@ -13,5 +13,5 @@ docker run --detach ^
            --rm ^
            --publish 2222:22/tcp ^
            --publish 8888:8888/tcp ^
-           --volume="%cd%:/home/dev" ^
+           --volume="%cd%:/home/dev/host" ^
            %CONTAINER_NAME%

@@ -186,6 +186,14 @@ RUN dos2unix /home/dev/app/app.c
 RUN dos2unix /home/dev/app/Makefile
 
 # -----------------------------------------------------------------
+# Create mount point
+# -----------------------------------------------------------------
+
+USER dev
+RUN mkdir /home/dev/host
+RUN chmod a+wxr /home/dev/host
+
+# -----------------------------------------------------------------
 # Configure the system for SSH
 # Look at the SSHD startup script "/etc/init.d/ssh".
 # This script prepares the environment for the SSH daemon to start.
