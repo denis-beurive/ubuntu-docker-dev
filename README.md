@@ -1,4 +1,4 @@
-# Using the Docket image
+# Using the Docker image
 
 This image contains the following development tools:
 - Go
